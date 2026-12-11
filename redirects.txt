@@ -1,0 +1,20 @@
+# Old URL (WordPress) -> new URL. Use for 301 redirects on the production server.
+/про-нас/  /pro-nas/
+/контакти/  /kontakty/
+/blog/  /blog/
+/uslugi/імплантація/  /posluhy/implantatsiya/
+/uslugi/видалення-зубів/  /posluhy/ortopediya/
+/uslugi/лікування-зубів/  /posluhy/likuvannya-zubiv/
+/uslugi/профілактика/  /posluhy/profilaktyka/
+/угода-користувача/  /dohovir-oferty/
+/privacy-policy/  /privacy-policy/
+/ортопедія-відновлення-зубів/стираєте-зуби-уві-сні-й-навіть-не-поміч/  /blog/bruksyzm-styrayete-zuby-uvi-sni/
+/хірургічне-втручання/імплантація-зубів-етапи-переваги-та-д/  /blog/implantatsiya-zubiv-etapy-perevahy-dohlyad/
+/ортопедія-відновлення-зубів/комплексне-відновлення-зубів-ортопе/  /blog/kompleksne-vidnovlennya-zubiv-na-implantakh/
+/діагностика/🦷-стоматологічне-обстеження-підліт/  /blog/stomatolohichne-obstezhennya-pidlitkiv/
+/діагностика/сучасне-обладнання-лікування-без-на/  /blog/suchasne-obladnannya-likuvannya-bez-naoslip/
+/хірургічне-втручання/імплантація-зубів-сучасне-рішення-дл/  /blog/implantatsiya-zubiv-suchasne-rishennya/
+/діагностика/3d-primescan-у-стоматологічній-діагностиці-та-п/  /blog/3d-primescan-u-diahnostytsi-ta-planuvanni/
+/естетична-стоматологія/відбілювання-зубів-переваги-та-безпе/  /blog/vidbilyuvannya-zubiv-perevahy-ta-bezpeka/
+/дитяча-стоматологія/комфорт-для-маленьких-пацієнтів🧸/  /blog/komfort-dlya-malenkykh-patsiyentiv/
+/новини/✨сучасна-3d-діагностика-в-dr-vlyalko-clinic/  /blog/suchasna-3d-diahnostyka/
